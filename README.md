@@ -1,7 +1,3 @@
-# Coding Interview Assessment
-
-This repository contains solutions for the four assessment tasks.
-
 ## Structure
 
 ```txt
@@ -27,16 +23,6 @@ Python solution:
 python A/main.py
 ```
 
-Example input:
-
-```txt
-4
-1 4
-2 5
-3 6
-4 7
-```
-
 The sequence alternates between `x` and `-x`, so the total is `0` when `n` is even and `x` when `n` is odd.
 
 ## Task B: CargoCraft Fleet
@@ -45,16 +31,6 @@ Python solution:
 
 ```bash
 python B/main.py
-```
-
-Example input:
-
-```txt
-4
-4
-7
-24
-998244353998244352
 ```
 
 The solution prints the minimum and maximum possible number of crafts using craft sizes `4` and `6`, or `-1` when the total cannot be formed.
@@ -66,8 +42,6 @@ Written answers are in:
 ```txt
 C/xero-api-answers.md
 ```
-
-The answers cover how to validate the Xero connection, diagnose invoice endpoint failures, retrieve invoices, retrieve a specific invoice, and handle `429` rate-limit responses.
 
 ## Task D: Frontend Coding Test
 
@@ -101,10 +75,3 @@ More details about the frontend implementation are available in:
 ```txt
 frontend/PROJECT_WALKTHROUGH.md
 ```
-
-## Assumptions
-
-- Task A and Task B read from standard input and write to standard output.
-- The frontend uses plain HTML, CSS, and JavaScript, which is allowed by the assessment.
-- The frontend mock API is implemented as local JavaScript functions because a real backend is not required.
-- The Xero API answers assume OAuth authentication has already been completed before calling Accounting API endpoints.
