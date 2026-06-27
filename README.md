@@ -24,6 +24,7 @@ python A/main.py
 ```
 
 The sequence alternates between `x` and `-x`, so the total is `0` when `n` is even and `x` when `n` is odd.
+simply run this code and put input at the terminal
 
 ## Task B: CargoCraft Fleet
 
@@ -34,6 +35,7 @@ python B/main.py
 ```
 
 The solution prints the minimum and maximum possible number of crafts using craft sizes `4` and `6`, or `-1` when the total cannot be formed.
+simply run this code and put input at the terminal
 
 ## Task C: API Questions
 
