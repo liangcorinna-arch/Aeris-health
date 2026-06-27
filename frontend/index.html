@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce Product Detail Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="top-bar">
+        <strong>Product Detail</strong>
+        <div class="cart-pill" id="cart-count">Cart: 0</div>
+      </header>
+
+      <section class="status-panel" id="loading-state">
+        Loading product...
+      </section>
+
+      <section class="status-panel error-state hidden" id="error-state">
+        Sorry, we could not load this product. Please try again later.
+      </section>
+
+      <section class="product-layout hidden" id="product-page">
+        <div class="product-image-panel">
+          <img
+            src="assets/product.svg"
+            alt="Nova Mini Console"
+            class="product-image"
+            id="product-image"
+          />
+        </div>
+
+        <div class="product-info">
+          <p class="eyebrow" id="product-id"></p>
+          <h1 id="product-name"></h1>
+          <p class="description" id="product-description"></p>
+
+          <div class="price-row">
+            <span class="price" id="product-price"></span>
+            <span class="stock" id="stock-status"></span>
+          </div>
+
+          <div class="purchase-panel">
+            <div class="variant-group">
+              <span class="control-label">Color</span>
+              <div class="variant-options" id="color-options"></div>
+            </div>
+
+            <div class="variant-group">
+              <span class="control-label">Size</span>
+              <div class="variant-options" id="size-options"></div>
+            </div>
+
+            <div class="quantity-block">
+              <span class="control-label">Quantity</span>
+              <div class="quantity-controls" aria-label="Quantity selector">
+                <button type="button" id="decrease-quantity" aria-label="Decrease quantity">
+                  -
+                </button>
+                <span id="quantity-value">1</span>
+                <button type="button" id="increase-quantity" aria-label="Increase quantity">
+                  +
+                </button>
+              </div>
+              <small id="quantity-max">Max: 0</small>
+            </div>
+
+            <button class="add-to-cart" type="button" id="add-to-cart">
+              Add to Cart
+            </button>
+
+            <p class="feedback hidden" id="feedback-message" role="status"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
