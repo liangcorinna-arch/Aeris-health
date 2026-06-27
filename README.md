@@ -69,9 +69,3 @@ The page includes:
 - mock product detail API
 - mock add-to-cart API
 - loading, API error, success, and failure states
-
-More details about the frontend implementation are available in:
-
-```txt
-frontend/PROJECT_WALKTHROUGH.md
-```
